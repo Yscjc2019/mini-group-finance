@@ -1,0 +1,4 @@
+doc_id,date,counterparty,description,amount,cost_amount
+SUB001,2026-12-01,Parent_Co,收到母公司投入的注册资本金存入银行,500000,0
+SUB002,2026-12-04,Parent_Co,向母公司Parent_Co采购一批货物入库，款项暂欠,150000,0
+SUB003,2026-12-05,外部客户丙,将上述从母公司购入的货物对外销售40%，收到银行转账,80000,60000

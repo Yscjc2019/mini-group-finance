@@ -1,0 +1,69 @@
+[
+  {
+    "voucher_id": "SUB001",
+    "date": "2026-12-01",
+    "summary": "收到母公司投入的注册资本金存入银行",
+    "is_intercompany": true,
+    "counterparty": "Parent_Co",
+    "entries": [
+      {
+        "account_code": "1001",
+        "debit": 500000.0,
+        "credit": 0.0
+      },
+      {
+        "account_code": "4001",
+        "debit": 0.0,
+        "credit": 500000.0
+      }
+    ]
+  },
+  {
+    "voucher_id": "SUB002",
+    "date": "2026-12-04",
+    "summary": "向母公司Parent_Co采购一批货物入库，款项暂欠",
+    "is_intercompany": true,
+    "counterparty": "Parent_Co",
+    "entries": [
+      {
+        "account_code": "1405",
+        "debit": 150000.0,
+        "credit": 0.0
+      },
+      {
+        "account_code": "2202",
+        "debit": 0.0,
+        "credit": 150000.0
+      }
+    ]
+  },
+  {
+    "voucher_id": "SUB003",
+    "date": "2026-12-05",
+    "summary": "将从母公司购入的货物对外销售40%，收到银行转账",
+    "is_intercompany": false,
+    "counterparty": "外部客户丙",
+    "entries": [
+      {
+        "account_code": "1001",
+        "debit": 80000.0,
+        "credit": 0.0
+      },
+      {
+        "account_code": "6001",
+        "debit": 0.0,
+        "credit": 80000.0
+      },
+      {
+        "account_code": "6401",
+        "debit": 60000.0,
+        "credit": 0.0
+      },
+      {
+        "account_code": "1405",
+        "debit": 0.0,
+        "credit": 60000.0
+      }
+    ]
+  }
+]

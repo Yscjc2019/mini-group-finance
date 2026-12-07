@@ -1,0 +1,98 @@
+[
+  {
+    "voucher_id": "DOC001",
+    "date": "2026-12-01",
+    "summary": "收到股东投资款存入银行",
+    "is_intercompany": false,
+    "counterparty": "股东A",
+    "entries": [
+      {
+        "account_code": "1001",
+        "debit": 1000000.00,
+        "credit": 0.00
+      },
+      {
+        "account_code": "4001",
+        "debit": 0.00,
+        "credit": 1000000.00
+      }
+    ]
+  },
+  {
+    "voucher_id": "DOC002",
+    "date": "2026-12-02",
+    "summary": "采购一批电子产品入库，款项暂欠",
+    "is_intercompany": false,
+    "counterparty": "外部供应商甲",
+    "entries": [
+      {
+        "account_code": "1405",
+        "debit": 300000.00,
+        "credit": 0.00
+      },
+      {
+        "account_code": "2202",
+        "debit": 0.00,
+        "credit": 300000.00
+      }
+    ]
+  },
+  {
+    "voucher_id": "DOC003",
+    "date": "2026-12-03",
+    "summary": "销售一批电子产品，收到银行转账",
+    "is_intercompany": false,
+    "counterparty": "外部客户乙",
+    "entries": [
+      {
+        "account_code": "1001",
+        "debit": 200000.00,
+        "credit": 0.00
+      },
+      {
+        "account_code": "6001",
+        "debit": 0.00,
+        "credit": 200000.00
+      },
+      {
+        "account_code": "6401",
+        "debit": 120000.00,
+        "credit": 0.00
+      },
+      {
+        "account_code": "1405",
+        "debit": 0.00,
+        "credit": 120000.00
+      }
+    ]
+  },
+  {
+    "voucher_id": "DOC004",
+    "date": "2026-12-04",
+    "summary": "向旗下子公司Sub_A销售一批货物，款项暂挂应收账款",
+    "is_intercompany": true,
+    "counterparty": "Sub_A",
+    "entries": [
+      {
+        "account_code": "1122",
+        "debit": 150000.00,
+        "credit": 0.00
+      },
+      {
+        "account_code": "6001",
+        "debit": 0.00,
+        "credit": 150000.00
+      },
+      {
+        "account_code": "6401",
+        "debit": 100000.00,
+        "credit": 0.00
+      },
+      {
+        "account_code": "1405",
+        "debit": 0.00,
+        "credit": 100000.00
+      }
+    ]
+  }
+]
